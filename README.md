@@ -9,6 +9,7 @@ I build apps, games, and platforms — mostly in React / React Native, TypeScrip
 ## 🚀 Projects
 
 ### [Strived](https://github.com/ssubbadongol/strived) `Private`
+[Strived Webssite](https://www.strived.co.uk/)
 **Graduate job-matching platform** — CTO & Co-founder
 
 A two-sided marketplace connecting graduates with employers through intelligent matching.
@@ -23,7 +24,7 @@ A two-sided marketplace connecting graduates with employers through intelligent 
 
 ---
 
-### [Tap-In Attendance](https://github.com/ssubbadongol/tap-in-attendance) `Private`
+### [Tap-In Attendance](https://github.com/ssubbadongol/tap-in-attendance-) `Private`
 **NFC-based university attendance system**
 
 A platform that replaces manual registers with tap-to-attend using NFC cards, built for university pilot deployments.
@@ -37,7 +38,7 @@ A platform that replaces manual registers with tap-to-attend using NFC cards, bu
 
 ---
 
-### [Soft Focus](https://github.com/ssubbadongol/soft-focus)
+### [Soft Focus](https://github.com/ssubbadongol/energy-app)
 **AI wellness app for neurodivergent students** · Solo build @ LeedsHack 2026 (24hrs)
 
 A cross-platform wellness companion with AI mentoring, anonymous community support, and focus tracking.
@@ -52,7 +53,7 @@ A cross-platform wellness companion with AI mentoring, anonymous community suppo
 
 ---
 
-### [Ghost Arena](https://github.com/ssubbadongol/ghost-arena) `Private`
+### [Ghost Arena](https://github.com/ssubbadongol/Ghost_arena) `Private`
 **Wave-survival shooter** — solo dev, Android-first
 
 A cute-but-deadly wave-survival arena shooter with kawaii ghost characters, deep weapon systems, and roguelike upgrade cards.
