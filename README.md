@@ -4,13 +4,15 @@
 
 I build apps, games, and platforms — mostly in React / React Native, TypeScript, and Godot. Currently looking for graduate roles in software engineering or data/AI.
 
+📂 **[Portfolio](https://github.com/ssubbadongol/Portfolio_detailed)** — full write-ups and screenshots for everything below.
+
 ---
 
 ## 🚀 Projects
 
-### [Strived](https://github.com/ssubbadongol/strived) `Private`
-[Strived Webssite](https://www.strived.co.uk/)
-**Graduate job-matching platform** — CTO & Co-founder
+### Strived `Private`
+[strived.co.uk](https://www.strived.co.uk/)
+**Graduate job-matching platform** — CTO
 
 A two-sided marketplace connecting graduates with employers through intelligent matching.
 
@@ -24,7 +26,7 @@ A two-sided marketplace connecting graduates with employers through intelligent 
 
 ---
 
-### [Tap-In Attendance](https://github.com/ssubbadongol/tap-in-attendance-) `Private`
+### Tap-In Attendance `Private`
 **NFC-based university attendance system**
 
 A platform that replaces manual registers with tap-to-attend using NFC cards, built for university pilot deployments.
@@ -53,7 +55,7 @@ A cross-platform wellness companion with AI mentoring, anonymous community suppo
 
 ---
 
-### [Ghost Arena](https://github.com/ssubbadongol/Ghost_arena) `Private`
+### Ghost Arena `Private`
 **Wave-survival shooter** — solo dev, Android-first
 
 A cute-but-deadly wave-survival arena shooter with kawaii ghost characters, deep weapon systems, and roguelike upgrade cards.
@@ -82,5 +84,6 @@ A cute-but-deadly wave-survival arena shooter with kawaii ghost characters, deep
 
 ## 📫 Get in Touch
 
+- 📂 [Portfolio](https://github.com/ssubbadongol/Portfolio_detailed)
 - 💼 [LinkedIn](https://www.linkedin.com/in/shashank-subba-dongol-3969b7333/)
 - 📧 s.subbadongol@gmail.com
