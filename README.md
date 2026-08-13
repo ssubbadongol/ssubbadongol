@@ -10,11 +10,10 @@ I build apps, games, and platforms — mostly in React / React Native, TypeScrip
 
 ## 🚀 Projects
 
-### Strived `Private`
-[strived.co.uk](https://www.strived.co.uk/)
-**Graduate job-matching platform** — CTO
+### Strived
+**Graduate job-matching platform** — CTO · `Private` · `Discontinued`
 
-A two-sided marketplace connecting graduates with employers through intelligent matching.
+A two-sided marketplace connecting graduates with employers through intelligent matching. The venture has since wound down.
 
 - Onboarding flow that captures degree, university, and preferences to match roles
 - Swipe-to-apply feed for fast applications
@@ -26,8 +25,8 @@ A two-sided marketplace connecting graduates with employers through intelligent 
 
 ---
 
-### Tap-In Attendance `Private`
-**NFC-based university attendance system**
+### Tap-In Attendance
+**NFC-based university attendance system** · `Private`
 
 A platform that replaces manual registers with tap-to-attend using NFC cards, built for university pilot deployments.
 
@@ -40,8 +39,8 @@ A platform that replaces manual registers with tap-to-attend using NFC cards, bu
 
 ---
 
-### [Soft Focus](https://github.com/ssubbadongol/energy-app)
-**AI wellness app for neurodivergent students** · Solo build @ LeedsHack 2026 (24hrs)
+### Soft Focus
+**AI wellness app for neurodivergent students** · Solo build @ LeedsHack 2026 (24hrs) · [Repo](https://github.com/ssubbadongol/energy-app)
 
 A cross-platform wellness companion with AI mentoring, anonymous community support, and focus tracking.
 
@@ -55,8 +54,8 @@ A cross-platform wellness companion with AI mentoring, anonymous community suppo
 
 ---
 
-### Ghost Arena `Private`
-**Wave-survival shooter** — solo dev, Android-first
+### Ghost Arena
+**Wave-survival shooter** — solo dev, Android-first · `Private`
 
 A cute-but-deadly wave-survival arena shooter with kawaii ghost characters, deep weapon systems, and roguelike upgrade cards.
 
